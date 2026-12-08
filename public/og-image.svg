@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#17212B"/>
+  <rect x="60" y="60" width="1080" height="510" rx="28" fill="#FFF8EA"/>
+  <rect x="60" y="60" width="1080" height="510" rx="28" fill="none" stroke="#F3C969" stroke-width="8"/>
+  <rect x="104" y="104" width="92" height="92" rx="24" fill="#17212B"/>
+  <path d="M176 126H144C127 126 126 147 140 153L162 161C177 166 175 184 158 184H128" fill="none" stroke="#F3C969" stroke-width="10" stroke-linecap="round"/>
+  <text x="220" y="170" fill="#17212B" font-family="Arial, sans-serif" font-size="54" font-weight="800">SAKSHI TAXI SERVICE</text>
+  <text x="104" y="290" fill="#17212B" font-family="Arial, sans-serif" font-size="76" font-weight="800">Ludhiana se, har raaste ke liye.</text>
+  <text x="104" y="355" fill="#3F6B4F" font-family="Arial, sans-serif" font-size="34" font-weight="700">Local rides • Airport • Outstation • Group travel</text>
+  <rect x="104" y="425" width="360" height="82" rx="18" fill="#E4A11B"/>
+  <text x="284" y="478" fill="#17212B" font-family="Arial, sans-serif" font-size="32" font-weight="800" text-anchor="middle">BOOK ON WHATSAPP</text>
+</svg>

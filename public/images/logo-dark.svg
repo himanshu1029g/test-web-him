@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="64" viewBox="0 0 240 64" role="img" aria-labelledby="title desc">
+  <title id="title">Sakshi Taxi Service</title>
+  <desc id="desc">Sakshi Taxi Service road-loop logo for dark backgrounds</desc>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#FFF8EA"/>
+  <path d="M49 17H28C18 17 17 29 26 32L39 37C48 40 47 51 37 51H17" fill="none" stroke="#E4A11B" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="49" cy="17" r="4" fill="#17212B"/>
+  <circle cx="17" cy="51" r="4" fill="#17212B"/>
+  <text x="78" y="29" fill="#FFF8EA" font-family="Arial, sans-serif" font-size="20" font-weight="800">SAKSHI</text>
+  <text x="78" y="48" fill="#F3C969" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">TAXI SERVICE</text>
+</svg>
