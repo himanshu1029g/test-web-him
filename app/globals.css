@@ -8,6 +8,9 @@
   --road: #17212b;
   --night: #0d1720;
   --cream: #fff8ea;
+  --warm: #f3f0e8;
+  --surface: #fbfaf6;
+  --field: #f5f2eb;
   --leaf: #3f6b4f;
   --ink: #182026;
   --line: #ded7c7;
@@ -15,9 +18,13 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; overflow-x: hidden; background: #fffdf8; color: var(--ink); }
+body { margin: 0; overflow-x: hidden; background: #f5f3ed; color: var(--ink); }
 main { width: 100%; min-width: 0; overflow-x: clip; }
 section { width: 100%; max-width: 100%; }
+.hero-viewport { min-height: calc(100vh - 124px); }
+@supports (height: 100svh) {
+  .hero-viewport { min-height: calc(100svh - 124px); }
+}
 a, button, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 a, button { cursor: pointer; }
 :focus-visible { outline: 3px solid var(--mustard); outline-offset: 2px; }
@@ -26,10 +33,10 @@ a, button { cursor: pointer; }
   .container-page { @apply mx-auto w-full max-w-[1184px] px-4 sm:px-6 lg:px-8; }
   .section-pad { @apply py-10 sm:py-14 lg:py-20; }
   .btn-primary { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-mustard px-5 py-3 text-sm font-extrabold text-ink transition duration-200 hover:bg-saffron active:scale-[0.98]; }
-  .btn-secondary { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-ink/20 bg-white px-5 py-3 text-sm font-extrabold text-ink transition duration-200 hover:border-ink/40 hover:bg-cream active:scale-[0.98]; }
-  .card { @apply rounded-2xl border border-line/80 bg-white shadow-card; }
+  .btn-secondary { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-ink/20 bg-surface px-5 py-3 text-sm font-extrabold text-ink transition duration-200 hover:border-ink/40 hover:bg-warm active:scale-[0.98]; }
+  .card { @apply rounded-2xl border border-line/80 bg-surface shadow-card; }
   .eyebrow { @apply text-xs font-extrabold uppercase tracking-[0.18em] text-leaf; }
-  .field { @apply min-h-12 w-full rounded-xl border border-line bg-white px-3 text-base text-ink outline-none transition placeholder:text-ink/40 focus:border-mustard focus:ring-2 focus:ring-mustard/20; }
+  .field { @apply min-h-12 w-full rounded-xl border border-line bg-field px-3 text-base text-ink outline-none transition placeholder:text-ink/40 focus:border-mustard focus:ring-2 focus:ring-mustard/20; }
   .field-label { @apply mb-1.5 block text-sm font-bold text-ink; }
 }
 
@@ -66,11 +73,38 @@ a, button { cursor: pointer; }
 .mobile-snap::-webkit-scrollbar { display: none; }
 .mobile-snap > * { scroll-snap-align: start; }
 
+.booking-calendar .rdp-root {
+  --rdp-accent-color: var(--leaf);
+  --rdp-accent-background-color: var(--warm);
+  --rdp-today-color: var(--leaf);
+  --rdp-day-width: 42px;
+  --rdp-day-height: 42px;
+  --rdp-day_button-width: 42px;
+  --rdp-day_button-height: 42px;
+  --rdp-day_button-border-radius: 12px;
+  color: var(--ink);
+  font-size: 13px;
+}
+.booking-calendar .rdp-day_button:hover:not(:disabled) { background: var(--warm); }
+.booking-calendar .rdp-selected .rdp-day_button { color: #fff; font-weight: 800; }
+.booking-calendar .rdp-nav button { border-radius: 10px; }
+.booking-calendar .rdp-nav button:hover { background: var(--warm); }
+
 @media (max-width: 639px) {
   body { font-size: 15px; }
   .field { min-height: 44px; }
   .btn-primary, .btn-secondary { min-height: 46px; }
   .section-pad h2 { line-height: 1.15; }
+  .booking-calendar { max-width: calc(100vw - 32px); }
+}
+
+@media (min-width: 1024px) {
+  .hero-viewport { min-height: calc(100vh - 72px); }
+}
+@supports (height: 100svh) {
+  @media (min-width: 1024px) {
+    .hero-viewport { min-height: calc(100svh - 72px); }
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

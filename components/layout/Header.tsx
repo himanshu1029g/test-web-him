@@ -18,7 +18,7 @@ const links = [
 export default function Header() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="sticky top-0 z-40 border-b border-line/70 bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-line/70 bg-surface/95 backdrop-blur">
       <div className="container-page flex h-16 items-center justify-between lg:h-[72px]">
         <Link href="/" className="flex items-center" aria-label="Sakshi Taxi Service home">
           <img src="/images/logo-light.svg" width="240" height="64" alt="Sakshi Taxi Service" className="h-10 w-auto lg:h-12" />
@@ -37,7 +37,7 @@ export default function Header() {
         </button>
       </div>
       {open && (
-        <nav id="mobile-menu" className="border-t border-line bg-white px-4 py-4 lg:hidden" aria-label="Mobile navigation">
+        <nav id="mobile-menu" className="border-t border-line bg-surface px-4 py-4 lg:hidden" aria-label="Mobile navigation">
           <div className="container-page grid gap-1 px-0">
             {links.map(([label, href]) => (
               <Link key={href} href={href} onClick={() => setOpen(false)} className="flex min-h-12 items-center rounded-lg px-3 font-bold hover:bg-cream">{label}</Link>

@@ -12,7 +12,7 @@ export default function FloatingActions() {
           <Phone size={20} /> Call
         </a>
       </div>
-      <div className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-3 border-t border-line bg-white p-2 sm:hidden" aria-label="Quick actions">
+      <div className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-3 border-t border-line bg-surface p-2 sm:hidden" aria-label="Quick actions">
         <a href={`tel:+91${WHATSAPP_NUMBER}`} className="flex min-h-12 flex-col items-center justify-center text-xs font-extrabold"><Phone size={18} />Call</a>
         <a href={`https://wa.me/${WHATSAPP_INTERNATIONAL}?text=${encodeURIComponent("Hello Sakshi Taxi Service, I want to book a cab.")}`} target="_blank" rel="noopener noreferrer" className="mx-1 flex min-h-12 flex-col items-center justify-center rounded-xl bg-[#1FA855] text-xs font-extrabold text-white"><MessageCircle size={18} />WhatsApp</a>
         <a href="/book" className="flex min-h-12 flex-col items-center justify-center text-xs font-extrabold text-leaf">Book ride</a>

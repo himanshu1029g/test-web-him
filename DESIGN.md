@@ -14,7 +14,10 @@ This is a light-primary, trust-led system with dark highway panels for contrast.
 | `--saffron` | `#F3C969` | Hero detail, hover accents |
 | `--road` | `#17212B` | Headers, dark panels |
 | `--night` | `#0D1720` | Footer and high-contrast blocks |
-| `--cream` | `#FFF8EA` | Page tint and warm surfaces |
+| `--cream` | `#FFF8EA` | Warm highlight panels |
+| `--warm` | `#F3F0E8` | Main warm ivory page and hero background |
+| `--surface` | `#FBFAF6` | Cards and controls instead of pure white |
+| `--field` | `#F5F2EB` | Input field surface |
 | `--leaf` | `#3F6B4F` | Trust/status and secondary emphasis |
 | `--ink` | `#182026` | Body and heading text |
 | `--line` | `#DED7C7` | Dividers and input borders |
@@ -45,7 +48,7 @@ The mark is a **road-loop `S`**: a continuous highway curve enclosed by a warm r
 - Cards: `16px` radius, 1px warm border, subtle shadow.
 - Inputs: `12px` radius, 48px minimum height.
 - Buttons: `12px` radius, 48-56px height, 150-220ms press/hover transitions.
-- Hero: asymmetric layout with a strong left headline and a right-side route illustration/booking area. Never centered by default.
+- Hero: viewport-aware asymmetric layout with a top-aligned headline, route illustration and complete quick-booking card visible above the fold.
 
 ## Motion
 
@@ -65,7 +68,7 @@ The mark is a **road-loop `S`**: a continuous highway curve enclosed by a warm r
 
 ## Responsive
 
-- 375px: 16px page gutters, stacked CTAs, compact header, bottom call/WhatsApp actions.
+- 375px: 16px page gutters, compact first-screen booking card, compact header, bottom call/WhatsApp actions.
 - 768px: 24px gutters, 2-column cards.
 - 1024px: expanded nav and 3-column grids.
 - 1440px: max-width 1184px, generous side margins.
